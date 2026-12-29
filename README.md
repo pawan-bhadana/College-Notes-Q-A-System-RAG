@@ -1,4 +1,5 @@
-# 📘 College Notes Q&A System (RAG) — Ongoing
+# 📘 College Notes Q&A System (RAG) 
+
 
 This project is a **Retrieval-Augmented Generation (RAG) based Question & Answer system** that allows students to ask questions over their **college notes, lecture PDFs, and study material** and receive accurate, context-aware answers.
 
